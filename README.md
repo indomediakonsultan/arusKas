@@ -1,4 +1,4 @@
-# ARUS KAS untuk Android
+# ARUS KAS untuk Android by Om Suyut
 
 Aplikasi pembukuan sederhana (halaman web yang dibungkus WebView layar penuh).
 Dirancang untuk Samsung Galaxy A54 5G (One UI 9.0, Android 17), minimal Android 10.
