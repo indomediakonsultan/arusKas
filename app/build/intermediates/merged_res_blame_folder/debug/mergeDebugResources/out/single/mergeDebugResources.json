@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.aruskas.app-debug-19:/drawable-nodpi_ic_launcher_monochrome.png.flat",
+        "source": "com.aruskas.app-main-21:/drawable-nodpi/ic_launcher_monochrome.png"
+    },
+    {
+        "merged": "com.aruskas.app-debug-19:/drawable-nodpi_ic_launcher_foreground.png.flat",
+        "source": "com.aruskas.app-main-21:/drawable-nodpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.aruskas.app-debug-19:/mipmap-anydpi_ic_launcher.xml.flat",
+        "source": "com.aruskas.app-main-21:/mipmap-anydpi/ic_launcher.xml"
+    }
+]
