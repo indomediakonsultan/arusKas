@@ -1,0 +1,4 @@
+#Tue Dec 08 10:27:30 WIB 2026
+base.0=/Users/masjoel/Appdev/docker/htdocs/ArusKas/app/build/intermediates/dex/release/mergeDexRelease/classes.dex
+path.0=classes.dex
+renamed.0=classes.dex

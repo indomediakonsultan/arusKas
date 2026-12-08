@@ -1,0 +1,26 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.aruskas.app-mergeReleaseResources-17:/values-night-v8/values-night-v8.xml",
+            "map": [
+                {
+                    "source": "/Users/masjoel/Appdev/docker/htdocs/ArusKas/app/src/main/res/values-night/colors.xml",
+                    "from": {
+                        "startLines": "1,2",
+                        "startColumns": "4,4",
+                        "startOffsets": "16,53",
+                        "endColumns": "36,47",
+                        "endOffsets": "48,96"
+                    },
+                    "to": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,92",
+                        "endColumns": "36,47",
+                        "endOffsets": "87,135"
+                    }
+                }
+            ]
+        }
+    ]
+}
